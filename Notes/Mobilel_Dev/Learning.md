@@ -1,0 +1,2 @@
+- Core components: View, SafeAreaView, KeyboardAvoidingView, Text, TextInput, Pressable, TouchableOpacity, Image
+- React fundamentals: React DOM, form handling (control and uncontrol) 
