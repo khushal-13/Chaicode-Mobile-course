@@ -34,9 +34,26 @@
               "icon": "lucide-file",
               "title": "Assignments"
             }
+          },
+          {
+            "id": "966914d432f824fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Assignments.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Assignments"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -203,13 +220,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "89cbb2fe6dc83ef6",
+  "active": "966914d432f824fc",
   "lastOpenFiles": [
-    "Navigation.md",
-    "Learning.md",
+    "Expo Router.md",
+    "React DOM under the hood.md",
     "Assignments.md",
+    "Learning.md",
+    "Navigation.md",
     "Images/Assignment-3.png",
-    "Images",
-    "React DOM under the hood.md"
+    "Images"
   ]
 }
